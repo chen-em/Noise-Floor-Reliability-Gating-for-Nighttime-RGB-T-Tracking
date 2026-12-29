@@ -1,0 +1,13 @@
+# Minimal runtime requirements (tested with the versions in parentheses)
+torch>=2.6            # 2.8.0 + CUDA 12.9
+torchvision
+timm
+numpy
+scipy
+opencv-python
+pandas
+pillow
+matplotlib
+easydict
+PyYAML
+tb-nightly            # only needed for tensorboard logging during training

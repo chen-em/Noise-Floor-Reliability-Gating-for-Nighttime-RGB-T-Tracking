@@ -1,0 +1,71 @@
+common sequences: 50
+
+=== single variants (mean over 50 sequences) ===
+seatrack_gamma_vis_4.0       SR_AUC=0.5705 PR@20=0.6651 PR@0.05=0.4618 PR@0.1=0.6008 SR@0.5=0.6523 mean_iou=0.5656
+seatrack_poisson_vis_8       SR_AUC=0.5694 PR@20=0.6797 PR@0.05=0.4817 PR@0.1=0.6193 SR@0.5=0.6623 mean_iou=0.5651
+seatrack_lowlight_vis        SR_AUC=0.5831 PR@20=0.6835 PR@0.05=0.4774 PR@0.1=0.6217 SR@0.5=0.6739 mean_iou=0.5782
+ft_s1_gamma_vis_4.0          SR_AUC=0.6469 PR@20=0.7598 PR@0.05=0.5497 PR@0.1=0.6917 SR@0.5=0.7459 mean_iou=0.6429
+ft_s1_poisson_vis_8          SR_AUC=0.5898 PR@20=0.6869 PR@0.05=0.5068 PR@0.1=0.6223 SR@0.5=0.6741 mean_iou=0.5852
+ft_s1_lowlight_vis           SR_AUC=0.6313 PR@20=0.7358 PR@0.05=0.5311 PR@0.1=0.6661 SR@0.5=0.7272 mean_iou=0.6268
+b_s0_gamma_vis_4.0           SR_AUC=0.6381 PR@20=0.7478 PR@0.05=0.5467 PR@0.1=0.6742 SR@0.5=0.7371 mean_iou=0.6338
+b_s0_poisson_vis_8           SR_AUC=0.6478 PR@20=0.7598 PR@0.05=0.5537 PR@0.1=0.6875 SR@0.5=0.7474 mean_iou=0.6442
+b_s0_lowlight_vis            SR_AUC=0.6521 PR@20=0.7687 PR@0.05=0.5524 PR@0.1=0.6917 SR@0.5=0.7532 mean_iou=0.6482
+b_s0_nogate_gamma_vis_4.0    SR_AUC=0.6407 PR@20=0.7476 PR@0.05=0.5537 PR@0.1=0.6823 SR@0.5=0.7357 mean_iou=0.6368
+b_s0_nogate_poisson_vis_8    SR_AUC=0.5835 PR@20=0.6622 PR@0.05=0.5046 PR@0.1=0.6080 SR@0.5=0.6656 mean_iou=0.5791
+b_s0_nogate_lowlight_vis     SR_AUC=0.6168 PR@20=0.7155 PR@0.05=0.5349 PR@0.1=0.6540 SR@0.5=0.7069 mean_iou=0.6122
+ft_nfrg                      SR_AUC=0.6813 PR@20=0.7893 PR@0.05=0.6058 PR@0.1=0.7406 SR@0.5=0.7847 mean_iou=0.6777
+ft_nfrg_noise_vis_2.0        SR_AUC=0.6284 PR@20=0.7360 PR@0.05=0.5441 PR@0.1=0.6730 SR@0.5=0.7269 mean_iou=0.6241
+ft_nfrg_drop_vis             SR_AUC=0.5939 PR@20=0.6867 PR@0.05=0.5150 PR@0.1=0.6315 SR@0.5=0.6791 mean_iou=0.5895
+ft_nfrg_lowlight_vis         SR_AUC=0.6346 PR@20=0.7413 PR@0.05=0.5366 PR@0.1=0.6707 SR@0.5=0.7278 mean_iou=0.6306
+seatrack                     SR_AUC=0.6363 PR@20=0.7543 PR@0.05=0.5321 PR@0.1=0.6914 SR@0.5=0.7373 mean_iou=0.6323
+ft                           SR_AUC=0.6896 PR@20=0.8048 PR@0.05=0.6109 PR@0.1=0.7473 SR@0.5=0.7955 mean_iou=0.6862
+ft_s1                        SR_AUC=0.6970 PR@20=0.8116 PR@0.05=0.6231 PR@0.1=0.7573 SR@0.5=0.8045 mean_iou=0.6934
+b_s0                         SR_AUC=0.6981 PR@20=0.8143 PR@0.05=0.6276 PR@0.1=0.7568 SR@0.5=0.8059 mean_iou=0.6951
+b_s0_noise_vis_2.0           SR_AUC=0.6462 PR@20=0.7628 PR@0.05=0.5529 PR@0.1=0.6891 SR@0.5=0.7497 mean_iou=0.6426
+b_s0_drop_vis                SR_AUC=0.6460 PR@20=0.7633 PR@0.05=0.5502 PR@0.1=0.6894 SR@0.5=0.7469 mean_iou=0.6422
+
+=== seed groups (mean +/- std over available seeds) ===
+FT clean           seeds=['0.6896', '0.6970', '0.6968'] mean=0.6944 std=0.0042
+FT noise2.0        seeds=['0.5866', '0.5831', '0.5651'] mean=0.5783 std=0.0115
+FT drop_vis        seeds=['0.5954', '0.6224', '0.5764'] mean=0.5981 std=0.0231
+Full clean         seeds=['0.6981', '0.6864', '0.6935'] mean=0.6927 std=0.0059
+Full noise2.0      seeds=['0.6462', '0.6337', '0.6415'] mean=0.6405 std=0.0063
+Full drop_vis      seeds=['0.6460', '0.6027', '0.6091'] mean=0.6193 std=0.0234
+w/o NFRG clean     seeds=['0.7009', '0.6852', '0.7001'] mean=0.6954 std=0.0089
+w/o NFRG noise2.0  seeds=['0.5654', '0.5763', '0.5608'] mean=0.5675 std=0.0080
+w/o NFRG drop_vis  seeds=['0.5772', '0.5913', '0.5949'] mean=0.5878 std=0.0093
+
+=== paired Wilcoxon (two-sided, n=50); SR_AUC / PR@20 ===
+b_s0_gamma_vis_4.0             vs seatrack_gamma_vis_4.0       SR_AUC +0.0677 (43/7 p=4.57e-07) | PR@20 +0.0827 (32/11 p=0.000143)
+b_s0_gamma_vis_4.0             vs ft_s1_gamma_vis_4.0          SR_AUC -0.0088 (24/26 p=0.841) | PR@20 -0.0120 (17/27 p=0.345)
+b_s0_gamma_vis_4.0             vs b_s0_nogate_gamma_vis_4.0    SR_AUC -0.0026 (31/19 p=0.323) | PR@20 +0.0002 (20/21 p=0.984)
+b_s0_poisson_vis_8             vs seatrack_poisson_vis_8       SR_AUC +0.0784 (38/12 p=0.000109) | PR@20 +0.0801 (26/17 p=0.0326)
+b_s0_poisson_vis_8             vs ft_s1_poisson_vis_8          SR_AUC +0.0580 (36/14 p=0.000451) | PR@20 +0.0729 (33/13 p=0.00428)
+b_s0_poisson_vis_8             vs b_s0_nogate_poisson_vis_8    SR_AUC +0.0643 (35/15 p=0.00253) | PR@20 +0.0976 (31/14 p=0.00253)
+b_s0_lowlight_vis              vs seatrack_lowlight_vis        SR_AUC +0.0690 (38/12 p=0.000194) | PR@20 +0.0852 (27/17 p=0.0113)
+b_s0_lowlight_vis              vs ft_s1_lowlight_vis           SR_AUC +0.0208 (29/21 p=0.249) | PR@20 +0.0328 (26/19 p=0.212)
+b_s0_lowlight_vis              vs b_s0_nogate_lowlight_vis     SR_AUC +0.0353 (31/18 p=0.0419) | PR@20 +0.0532 (26/17 p=0.0321)
+b_s0_nogate_lowlight_vis       vs seatrack_lowlight_vis        SR_AUC +0.0337 (37/13 p=0.00939) | PR@20 +0.0320 (27/18 p=0.136)
+ft_nfrg                        vs ft                           SR_AUC -0.0083 (24/26 p=0.863) | PR@20 -0.0156 (13/23 p=0.192)
+ft_nfrg                        vs b_s0                         SR_AUC -0.0168 (20/29 p=0.401) | PR@20 -0.0250 (20/22 p=0.955)
+ft_nfrg_noise_vis_2.0          vs ft_noise_vis_2.0             SR_AUC +0.0418 (34/16 p=0.0016) | PR@20 +0.0600 (27/19 p=0.00756)
+ft_nfrg_noise_vis_2.0          vs b_s0_noise_vis_2.0           SR_AUC -0.0178 (25/25 p=0.592) | PR@20 -0.0268 (19/23 p=0.371)
+ft_nfrg_noise_vis_2.0          vs ft_nfrg                      SR_AUC -0.0530 (16/34 p=0.00331) | PR@20 -0.0533 (10/34 p=0.00409)
+ft_nfrg_drop_vis               vs ft_drop_vis                  SR_AUC -0.0015 (27/23 p=0.592) | PR@20 -0.0005 (22/19 p=0.456)
+ft_nfrg_drop_vis               vs ft_nfrg                      SR_AUC -0.0875 (14/36 p=7.5e-05) | PR@20 -0.1026 (11/31 p=0.000497)
+ft_nfrg_lowlight_vis           vs ft_s1_lowlight_vis           SR_AUC +0.0033 (25/25 p=0.767) | PR@20 +0.0054 (17/26 p=0.277)
+ft_nfrg_lowlight_vis           vs b_s0_lowlight_vis            SR_AUC -0.0175 (23/27 p=0.157) | PR@20 -0.0274 (16/24 p=0.0452)
+ft_nfrg_lowlight_vis           vs ft_nfrg                      SR_AUC -0.0467 (19/31 p=0.0242) | PR@20 -0.0480 (14/29 p=0.0147)
+
+=== multi-seed pooled per-sequence test: mean over 3 seeds (SR_AUC) ===
+Full vs FT clean             diff=-0.0018 better/worse=24/26 p=0.841
+Full vs FT noise2.0          diff=+0.0622 better/worse=38/12 p=0.000104
+Full vs FT drop_vis          diff=+0.0212 better/worse=33/17 p=0.00738
+Full vs w/o NFRG noise2.0    diff=+0.0730 better/worse=37/13 p=0.000156
+Full vs w/o NFRG drop_vis    diff=+0.0315 better/worse=33/17 p=0.0119
+w/o NFRG vs FT noise2.0      diff=-0.0108 better/worse=22/28 p=0.362
+w/o NFRG vs FT drop_vis      diff=-0.0103 better/worse=23/27 p=0.388
+
+=== RGBT234 zero-shot (234 sequences) ===
+rgbt234_base   n=234 frames=116649 SR_AUC=0.6276 PR@20=0.8623 PR@0.05=0.4582 PR@0.1=0.6924 SR@0.5=0.7739 mean_iou=0.6251
+rgbt234_b_s0   n=234 frames=116649 SR_AUC=0.6305 PR@20=0.8430 PR@0.05=0.4656 PR@0.1=0.6789 SR@0.5=0.7684 mean_iou=0.6278

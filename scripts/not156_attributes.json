@@ -1,0 +1,1415 @@
+{
+  "test": {
+    "adapter1": [
+      "Background Clutter",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion"
+    ],
+    "basketball2": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "basketball4": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "Illumination Variation",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "beer3": [
+      "Thermal Crossover",
+      "Background Clutter",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "behindtree": [
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "behindwindow": [
+      "Hyaline Occlusion",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "bike": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Background Clutter",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "bottle1": [
+      "Thermal Crossover",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "bottle2": [
+      "Thermal Crossover",
+      "Noise",
+      "Similar Object",
+      "Partial Occlusion",
+      "Motion Blur",
+      "Low Resolution"
+    ],
+    "boxing": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "car11": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "car2": [
+      "Illumination Variation",
+      "Background Clutter",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "car5": [
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "car8": [
+      "Illumination Variation",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion"
+    ],
+    "cat1": [
+      "Background Clutter",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "cat4": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "cat5": [
+      "Illumination Variation",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "coke": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation"
+    ],
+    "corridor1": [
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "courtyard2": [
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Low Resolution"
+    ],
+    "crossroad": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Background Clutter",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Low Resolution"
+    ],
+    "dog4": [
+      "Scale Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "ebike1": [
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Out-of-Plane Rotation"
+    ],
+    "hand1": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "harddisk": [
+      "Thermal Crossover",
+      "Background Clutter",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "head2": [
+      "Illumination Variation",
+      "Noise",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "jump1": [
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "leaf2": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "Background Clutter",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "lieongrass": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "lightup": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "manwithbag": [
+      "Thermal Crossover",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation"
+    ],
+    "person1": [
+      "Background Clutter",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "person2": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "person3": [
+      "Background Clutter",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "person5": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "phone1": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "racket1": [
+      "Thermal Crossover",
+      "Background Clutter",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation"
+    ],
+    "runner1": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "runner5": [
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "situp": [
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "sofaarea": [
+      "Illumination Variation",
+      "Noise",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "tabletennis": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-View",
+      "Low Resolution"
+    ],
+    "threeriders": [
+      "Illumination Variation",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Motion Blur"
+    ],
+    "toycar1": [
+      "Illumination Variation",
+      "Background Clutter",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "truck1": [
+      "Illumination Variation",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation"
+    ],
+    "twoman1": [
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "umbrella": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "undershadow": [
+      "Thermal Crossover",
+      "Background Clutter",
+      "Partial Occlusion",
+      "Total Occlusion"
+    ],
+    "undertree2": [
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "walkout": [
+      "Hyaline Occlusion",
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ]
+  },
+  "train": {
+    "basketball1": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Background Clutter",
+      "Similar Object",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Out-of-View",
+      "Low Resolution"
+    ],
+    "basketball3": [
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "basketball5": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "basketball6": [
+      "Thermal Crossover",
+      "Background Clutter",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "beer1": [
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "beer4": [
+      "Similar Object",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Motion Blur",
+      "In-Plane Rotation"
+    ],
+    "beer5": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "Similar Object",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "behindbush": [
+      "Background Clutter",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "behindsteam": [
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "bottle3": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "car1": [
+      "Illumination Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation"
+    ],
+    "car10": [
+      "Illumination Variation",
+      "Similar Object",
+      "Partial Occlusion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "car3": [
+      "Illumination Variation",
+      "Partial Occlusion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "car4": [
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation"
+    ],
+    "car6": [
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "car7": [
+      "Illumination Variation",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation"
+    ],
+    "car9": [
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Low Resolution"
+    ],
+    "cat2": [
+      "Noise",
+      "High Illumination Overexposure",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "cat3": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "chargingstation": [
+      "Illumination Variation",
+      "Background Clutter",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Out-of-Plane Rotation",
+      "Out-of-View",
+      "Low Resolution"
+    ],
+    "corridor2": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Similar Object",
+      "Partial Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation"
+    ],
+    "courtyard1": [
+      "High Illumination Overexposure",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation"
+    ],
+    "crossbush": [
+      "Illumination Variation",
+      "Background Clutter",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "cushion": [
+      "Thermal Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "dog1": [
+      "Thermal Crossover",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Motion Blur",
+      "Low Resolution"
+    ],
+    "dog2": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Noise",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation"
+    ],
+    "dog3": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Noise",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation"
+    ],
+    "drinkwater": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Deformation",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "dumbbell1": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Deformation",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "dumbbell2": [
+      "Thermal Crossover",
+      "Partial Occlusion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "ebike2": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Scale Variation",
+      "Motion Blur",
+      "Out-of-View"
+    ],
+    "ebike3": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "ebike4": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Scale Variation",
+      "Low Resolution"
+    ],
+    "ebike5": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "enterroom": [
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "exercise": [
+      "Thermal Crossover",
+      "Noise",
+      "Similar Object",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "face1": [
+      "Illumination Variation",
+      "Noise",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Out-of-Plane Rotation"
+    ],
+    "fourman": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion"
+    ],
+    "grass": [
+      "Thermal Variation",
+      "Background Clutter",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "head1": [
+      "Illumination Variation",
+      "Noise",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "head3": [
+      "Hyaline Occlusion",
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "head4": [
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-View",
+      "Low Resolution"
+    ],
+    "headwithhood": [
+      "Hyaline Occlusion",
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "hood": [
+      "Illumination Variation",
+      "Background Clutter",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Low Resolution"
+    ],
+    "jump2": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "kid1": [
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "leaf1": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "library1": [
+      "Thermal Crossover",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Low Resolution"
+    ],
+    "library2": [
+      "Thermal Crossover",
+      "Hyaline Occlusion",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Low Resolution"
+    ],
+    "light": [
+      "High Illumination Overexposure",
+      "Fast Motion",
+      "Motion Blur",
+      "Low Resolution"
+    ],
+    "lightstick": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Low Resolution"
+    ],
+    "metalframe": [
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "ongrass1": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Background Clutter",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Out-of-Plane Rotation"
+    ],
+    "ongrass2": [
+      "Illumination Variation",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "onstep": [
+      "Illumination Variation",
+      "Noise",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "person4": [
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Deformation",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "person6": [
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Similar Object",
+      "Scale Variation",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "person7": [
+      "Thermal Crossover",
+      "High Illumination Overexposure",
+      "Similar Object",
+      "Scale Variation",
+      "Deformation",
+      "Out-of-View"
+    ],
+    "person8": [
+      "Background Clutter",
+      "Noise",
+      "Partial Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation"
+    ],
+    "phone2": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "racket2": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "Background Clutter",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Out-of-View",
+      "Low Resolution"
+    ],
+    "rider1": [
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "rider2": [
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "rider3": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "rider4": [
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "rider5": [
+      "Scale Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation"
+    ],
+    "runner2": [
+      "Illumination Variation",
+      "Similar Object",
+      "Scale Variation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "runner3": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation"
+    ],
+    "runner4": [
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "runner6": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "runner7": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur"
+    ],
+    "scissor": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "Illumination Variation",
+      "Background Clutter",
+      "Noise",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "shot1": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "shot2": [
+      "Thermal Crossover",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "stretch": [
+      "Thermal Variation",
+      "Scale Variation",
+      "Deformation",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "table": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "takeoffclothes": [
+      "Thermal Variation",
+      "Illumination Variation",
+      "Noise",
+      "Scale Variation",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "tape": [
+      "Thermal Crossover",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "threeman": [
+      "Thermal Crossover",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur"
+    ],
+    "throwtrash": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "toycar2": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "toyplane1": [
+      "Thermal Crossover",
+      "Background Clutter",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "In-Plane Rotation",
+      "Out-of-Plane Rotation"
+    ],
+    "toyplane2": [
+      "Similar Object",
+      "Partial Occlusion",
+      "Motion Blur"
+    ],
+    "trashbin": [
+      "Scale Variation",
+      "Partial Occlusion",
+      "Motion Blur"
+    ],
+    "treadmill": [
+      "Partial Occlusion",
+      "Deformation",
+      "Motion Blur"
+    ],
+    "truck2": [
+      "Illumination Variation",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "twofaces": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "twoman2": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation"
+    ],
+    "twoman3": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "twoman4": [
+      "Thermal Crossover",
+      "Thermal Variation",
+      "Similar Object",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "twoman5": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "twoman_f": [
+      "Thermal Crossover",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "twoman_s": [
+      "Thermal Crossover",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Deformation",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Out-of-View"
+    ],
+    "undertree1": [
+      "High Illumination Overexposure",
+      "Partial Occlusion",
+      "Deformation",
+      "Out-of-Plane Rotation"
+    ],
+    "walker1": [
+      "Thermal Crossover",
+      "Hyaline Occlusion",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Motion Blur",
+      "Out-of-Plane Rotation"
+    ],
+    "walker2": [
+      "Scale Variation",
+      "Partial Occlusion"
+    ],
+    "walker3": [
+      "Illumination Variation",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Deformation",
+      "Motion Blur",
+      "Out-of-Plane Rotation",
+      "Low Resolution"
+    ],
+    "walker4": [
+      "Thermal Crossover",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion"
+    ],
+    "walker5": [
+      "Thermal Crossover",
+      "Illumination Variation",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Total Occlusion",
+      "Motion Blur",
+      "Low Resolution"
+    ],
+    "walker6": [
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "walkers": [
+      "Thermal Crossover",
+      "Noise",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "walkparallel": [
+      "Illumination Variation",
+      "Similar Object",
+      "Scale Variation",
+      "Partial Occlusion"
+    ],
+    "weightlifting": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Deformation",
+      "Fast Motion",
+      "Out-of-Plane Rotation"
+    ],
+    "wharf": [
+      "Background Clutter",
+      "High Illumination Overexposure",
+      "Scale Variation",
+      "Partial Occlusion",
+      "Low Resolution"
+    ],
+    "window": [
+      "Thermal Crossover",
+      "Similar Object",
+      "Scale Variation",
+      "Motion Blur",
+      "In-Plane Rotation"
+    ]
+  }
+}

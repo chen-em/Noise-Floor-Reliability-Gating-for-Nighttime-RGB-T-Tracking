@@ -1,0 +1,51 @@
+common sequences: 50; available variants: ['ft_s1', 'ft_s1_noise_vis_2.0', 'ft_s1_drop_vis', 'ft_s1_poisson_vis_8', 'ft_s1_lowlight_vis', 'na_s1', 'na_s1_noise_vis_2.0', 'na_s1_drop_vis', 'na_s1_poisson_vis_8', 'na_s1_lowlight_vis', 'md_s1', 'md_s1_noise_vis_2.0', 'md_s1_drop_vis', 'md_s1_poisson_vis_8', 'md_s1_lowlight_vis', 'b_s1', 'b_s1_noise_vis_2.0', 'b_s1_drop_vis', 'b_s0', 'b_s0_noise_vis_2.0', 'b_s0_drop_vis', 'b_s0_poisson_vis_8', 'b_s0_lowlight_vis']
+
+=== SR_AUC / PR@20 by condition ===
+condition  variant                SR_AUC    PR@20   SR@0.5
+clean      ft_s1                  0.6970   0.8116   0.8045
+clean      na_s1                  0.6942   0.8113   0.8016
+clean      md_s1                  0.6832   0.7913   0.7875
+
+noise2     ft_s1_noise_vis_2.0    0.5831   0.6680   0.6685
+noise2     na_s1_noise_vis_2.0    0.6137   0.7157   0.7073
+noise2     md_s1_noise_vis_2.0    0.5770   0.6566   0.6616
+
+drop_vis   ft_s1_drop_vis         0.6224   0.7265   0.7211
+drop_vis   na_s1_drop_vis         0.6010   0.6958   0.6894
+drop_vis   md_s1_drop_vis         0.6148   0.7171   0.7114
+
+poisson8   ft_s1_poisson_vis_8    0.5898   0.6869   0.6741
+poisson8   na_s1_poisson_vis_8    0.6197   0.7187   0.7107
+poisson8   md_s1_poisson_vis_8    0.5920   0.6785   0.6756
+
+lowlight   ft_s1_lowlight_vis     0.6313   0.7358   0.7272
+lowlight   na_s1_lowlight_vis     0.6360   0.7412   0.7311
+lowlight   md_s1_lowlight_vis     0.6218   0.7226   0.7148
+
+=== paired Wilcoxon (two-sided), n=50 ===
+na_s1                        vs ft_s1                      SR_AUC diff=-0.0028  better/worse=26/24 p=0.6877
+na_s1                        vs ft_s1                      PR@20  diff=-0.0003  better/worse=16/23 p=0.6056
+md_s1                        vs ft_s1                      SR_AUC diff=-0.0137  better/worse=23/27 p=0.2491
+md_s1                        vs ft_s1                      PR@20  diff=-0.0203  better/worse=18/22 p=0.3714
+na_s1                        vs md_s1                      SR_AUC diff=+0.0109  better/worse=25/25 p=0.9847
+na_s1                        vs md_s1                      PR@20  diff=+0.0200  better/worse=14/21 p=0.7681
+na_s1_noise_vis_2.0          vs ft_s1_noise_vis_2.0        SR_AUC diff=+0.0306  better/worse=36/14 p=0.007609
+na_s1_noise_vis_2.0          vs ft_s1_noise_vis_2.0        PR@20  diff=+0.0477  better/worse=25/19 p=0.1099
+md_s1_noise_vis_2.0          vs ft_s1_noise_vis_2.0        SR_AUC diff=-0.0061  better/worse=19/31 p=0.1943
+md_s1_noise_vis_2.0          vs ft_s1_noise_vis_2.0        PR@20  diff=-0.0113  better/worse=16/26 p=0.2794
+na_s1_drop_vis               vs ft_s1_drop_vis             SR_AUC diff=-0.0215  better/worse=25/25 p=0.3091
+na_s1_drop_vis               vs ft_s1_drop_vis             PR@20  diff=-0.0308  better/worse=15/23 p=0.09681
+md_s1_drop_vis               vs ft_s1_drop_vis             SR_AUC diff=-0.0076  better/worse=26/24 p=0.5985
+md_s1_drop_vis               vs ft_s1_drop_vis             PR@20  diff=-0.0095  better/worse=18/22 p=0.4516
+na_s1_poisson_vis_8          vs ft_s1_poisson_vis_8        SR_AUC diff=+0.0299  better/worse=40/10 p=9.469e-05
+na_s1_poisson_vis_8          vs ft_s1_poisson_vis_8        PR@20  diff=+0.0318  better/worse=34/11 p=0.004691
+md_s1_poisson_vis_8          vs ft_s1_poisson_vis_8        SR_AUC diff=+0.0022  better/worse=25/25 p=0.5721
+md_s1_poisson_vis_8          vs ft_s1_poisson_vis_8        PR@20  diff=-0.0084  better/worse=20/24 p=0.6323
+na_s1_lowlight_vis           vs ft_s1_lowlight_vis         SR_AUC diff=+0.0047  better/worse=30/20 p=0.3326
+na_s1_lowlight_vis           vs ft_s1_lowlight_vis         PR@20  diff=+0.0054  better/worse=23/20 p=0.9422
+md_s1_lowlight_vis           vs ft_s1_lowlight_vis         SR_AUC diff=-0.0094  better/worse=24/26 p=0.7161
+md_s1_lowlight_vis           vs ft_s1_lowlight_vis         PR@20  diff=-0.0133  better/worse=19/22 p=0.3508
+na_s1_noise_vis_2.0          vs b_s1_noise_vis_2.0         SR_AUC diff=-0.0200  better/worse=25/24 p=0.5019
+na_s1_noise_vis_2.0          vs b_s1_noise_vis_2.0         PR@20  diff=-0.0302  better/worse=21/22 p=0.1782
+na_s1_drop_vis               vs b_s1_drop_vis              SR_AUC diff=-0.0018  better/worse=23/27 p=0.1629
+na_s1_drop_vis               vs b_s1_drop_vis              PR@20  diff=-0.0076  better/worse=18/26 p=0.09631

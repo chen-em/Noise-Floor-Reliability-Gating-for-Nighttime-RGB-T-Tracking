@@ -1,0 +1,128 @@
+variants: ['seatrack', 'qmr', 'ft', 'ft_s1', 'ft_s2', 'b_s0', 'b_s1', 'b_s2', 'b_nonda', 'b_noaghm', 'b_pretest', 'b_s0_noise_vis_2.0', 'b_s0_noise_vis_1.0', 'b_s0_drop_vis', 'b_s0_drop_tir', 'b_s0_nogate', 'b_s0_nogate_noise_vis_2.0', 'b_s0_nogate_drop_vis', 'b_s1_noise_vis_2.0', 'b_s2_noise_vis_2.0', 'b_s1_drop_vis', 'b_nonda_noise_vis_2.0', 'b_noaghm_noise_vis_2.0', 'ft_noise_vis_2.0', 'ft_drop_vis', 'full', 'full_drop_vis', 'full_noise_vis_2.0']  common sequences: 50
+
+=== mean over 50 sequences ===
+variant                    SR_AUC    PR@20  PR@0.05   PR@0.1   SR@0.5 mean_iou
+seatrack                   0.6363   0.7543   0.5321   0.6914   0.7373   0.6323
+qmr                        0.6817   0.7940   0.6067   0.7375   0.7846   0.6780
+ft                         0.6896   0.8048   0.6109   0.7473   0.7955   0.6862
+ft_s1                      0.6970   0.8116   0.6231   0.7573   0.8045   0.6934
+ft_s2                      0.6968   0.8136   0.6215   0.7615   0.8057   0.6934
+b_s0                       0.6981   0.8143   0.6276   0.7568   0.8059   0.6951
+b_s1                       0.6864   0.7961   0.6237   0.7468   0.7892   0.6830
+b_s2                       0.6935   0.8047   0.6276   0.7540   0.7996   0.6902
+b_nonda                    0.6894   0.8052   0.6102   0.7480   0.7962   0.6860
+b_noaghm                   0.6900   0.8057   0.6241   0.7496   0.7957   0.6866
+b_pretest                  0.6931   0.8059   0.6217   0.7525   0.7966   0.6896
+b_s0_noise_vis_2.0         0.6462   0.7628   0.5529   0.6891   0.7497   0.6426
+b_s0_noise_vis_1.0         0.6228   0.7305   0.5218   0.6553   0.7198   0.6189
+b_s0_drop_vis              0.6460   0.7633   0.5502   0.6894   0.7469   0.6422
+b_s0_drop_tir              0.3266   0.3582   0.2454   0.3250   0.3523   0.3185
+b_s0_nogate                0.7009   0.8161   0.6355   0.7600   0.8075   0.6978
+b_s0_nogate_noise_vis_2.0   0.5654   0.6358   0.4676   0.5798   0.6471   0.5608
+b_s0_nogate_drop_vis       0.5772   0.6590   0.4925   0.6015   0.6612   0.5723
+b_s1_noise_vis_2.0         0.6337   0.7459   0.5516   0.6811   0.7344   0.6295
+b_s2_noise_vis_2.0         0.6415   0.7585   0.5526   0.6895   0.7440   0.6377
+b_s1_drop_vis              0.6027   0.7034   0.5198   0.6459   0.6936   0.5986
+b_nonda_noise_vis_2.0      0.6320   0.7480   0.5423   0.6804   0.7339   0.6280
+b_noaghm_noise_vis_2.0     0.6394   0.7554   0.5495   0.6876   0.7431   0.6353
+ft_noise_vis_2.0           0.5866   0.6760   0.4942   0.6156   0.6727   0.5815
+ft_drop_vis                0.5954   0.6871   0.5108   0.6347   0.6832   0.5908
+full                       0.7044   0.8219   0.6357   0.7634   0.8116   0.7015
+full_drop_vis              0.6238   0.7264   0.5260   0.6580   0.7205   0.6194
+full_noise_vis_2.0         0.5725   0.6493   0.4862   0.5974   0.6524   0.5677
+FT seeds SR_AUC: ['0.6896', '0.6970', '0.6968'] mean=0.6944 std=0.0042
+Full seeds SR_AUC: ['0.6981', '0.6864', '0.6935'] mean=0.6927 std=0.0059
+
+=== paired Wilcoxon (two-sided), n=50 ===
+b_s0                         vs ft                         SR_AUC diff=+0.0085  better/worse=30/20  W=  553.0 p=0.4207
+b_s0                         vs ft                         PR@20  diff=+0.0094  better/worse=21/20  W=  426.0 p=0.9535
+b_s1                         vs ft_s1                      SR_AUC diff=-0.0105  better/worse=20/30  W=  533.0 p=0.3183
+b_s1                         vs ft_s1                      PR@20  diff=-0.0155  better/worse=13/24  W=  224.0 p=0.05442
+b_s2                         vs ft_s2                      SR_AUC diff=-0.0033  better/worse=27/23  W=  634.5 p=0.9847
+b_s2                         vs ft_s2                      PR@20  diff=-0.0088  better/worse=17/23  W=  319.0 p=0.2213
+b_s0                         vs seatrack                   SR_AUC diff=+0.0619  better/worse=41/8   W=  163.0 p=7.774e-06
+b_s0                         vs seatrack                   PR@20  diff=+0.0600  better/worse=27/17  W=  272.0 p=0.009256
+ft                           vs seatrack                   SR_AUC diff=+0.0533  better/worse=43/7   W=  173.0 p=1.75e-06
+ft                           vs seatrack                   PR@20  diff=+0.0506  better/worse=29/12  W=  214.0 p=0.005022
+b_s0                         vs qmr                        SR_AUC diff=+0.0164  better/worse=28/22  W=  568.0 p=0.5086
+b_s0                         vs qmr                        PR@20  diff=+0.0202  better/worse=22/19  W=  410.0 p=0.7905
+b_s1                         vs b_s0                       SR_AUC diff=-0.0117  better/worse=20/30  W=  497.0 p=0.1781
+b_s1                         vs b_s0                       PR@20  diff=-0.0181  better/worse=14/27  W=  296.5 p=0.08248
+b_s2                         vs b_s0                       SR_AUC diff=-0.0046  better/worse=22/28  W=  510.0 p=0.2223
+b_s2                         vs b_s0                       PR@20  diff=-0.0095  better/worse=14/24  W=  261.0 p=0.1123
+ft_s1                        vs ft                         SR_AUC diff=+0.0074  better/worse=26/24  W=  601.0 p=0.7304
+ft_s1                        vs ft                         PR@20  diff=+0.0068  better/worse=23/15  W=  310.0 p=0.3803
+ft_s2                        vs ft                         SR_AUC diff=+0.0072  better/worse=29/21  W=  531.0 p=0.3091
+ft_s2                        vs ft                         PR@20  diff=+0.0087  better/worse=22/15  W=  249.0 p=0.122
+b_s1                         vs ft                         SR_AUC diff=-0.0032  better/worse=28/22  W=  617.0 p=0.8482
+b_s1                         vs ft                         PR@20  diff=-0.0087  better/worse=18/22  W=  363.5 p=0.532
+b_s2                         vs ft                         SR_AUC diff=+0.0039  better/worse=26/24  W=  614.0 p=0.8258
+b_s2                         vs ft                         PR@20  diff=-0.0001  better/worse=18/21  W=  351.0 p=0.5863
+b_s0                         vs ft_s1                      SR_AUC diff=+0.0012  better/worse=25/25  W=  600.0 p=0.7233
+b_s0                         vs ft_s1                      PR@20  diff=+0.0027  better/worse=21/21  W=  434.0 p=0.8268
+b_s0                         vs ft_s2                      SR_AUC diff=+0.0013  better/worse=26/24  W=  580.0 p=0.5852
+b_s0                         vs ft_s2                      PR@20  diff=+0.0007  better/worse=20/21  W=  378.5 p=0.5004
+b_s0                         vs b_nonda                    SR_AUC diff=+0.0088  better/worse=30/20  W=  535.0 p=0.3278
+b_s0                         vs b_nonda                    PR@20  diff=+0.0090  better/worse=22/19  W=  430.0 p=0.9948
+b_s0                         vs b_noaghm                   SR_AUC diff=+0.0081  better/worse=25/25  W=  578.0 p=0.5721
+b_s0                         vs b_noaghm                   PR@20  diff=+0.0086  better/worse=17/21  W=  353.0 p=0.7997
+b_s0_nogate                  vs b_s0                       SR_AUC diff=+0.0028  better/worse=28/22  W=  546.0 p=0.3829
+b_s0_nogate                  vs b_s0                       PR@20  diff=+0.0019  better/worse=15/22  W=  350.0 p=0.9819
+b_s0_noise_vis_2.0           vs ft_noise_vis_2.0           SR_AUC diff=+0.0596  better/worse=37/13  W=  291.0 p=0.0005967
+b_s0_noise_vis_2.0           vs ft_noise_vis_2.0           PR@20  diff=+0.0868  better/worse=30/15  W=  220.5 p=0.0008011
+b_s0_noise_vis_2.0           vs b_s0_drop_vis              SR_AUC diff=+0.0002  better/worse=26/24  W=  605.0 p=0.7594
+b_s0_noise_vis_2.0           vs b_s0_drop_vis              PR@20  diff=-0.0005  better/worse=19/21  W=  384.0 p=0.7267
+b_s0_noise_vis_1.0           vs b_s0_drop_vis              SR_AUC diff=-0.0232  better/worse=23/26  W=  459.0 p=0.1268
+b_s0_noise_vis_1.0           vs b_s0_drop_vis              PR@20  diff=-0.0327  better/worse=17/28  W=  364.0 p=0.08316
+ft_noise_vis_2.0             vs ft_drop_vis                SR_AUC diff=-0.0087  better/worse=19/31  W=  530.0 p=0.3045
+ft_noise_vis_2.0             vs ft_drop_vis                PR@20  diff=-0.0112  better/worse=19/25  W=  435.0 p=0.4838
+b_s0_noise_vis_2.0           vs b_s0                       SR_AUC diff=-0.0520  better/worse=16/34  W=  340.0 p=0.003544
+b_s0_noise_vis_2.0           vs b_s0                       PR@20  diff=-0.0515  better/worse=15/29  W=  292.0 p=0.01783
+b_s0_noise_vis_1.0           vs b_s0                       SR_AUC diff=-0.0753  better/worse=14/36  W=  256.0 p=0.0001363
+b_s0_noise_vis_1.0           vs b_s0                       PR@20  diff=-0.0837  better/worse=12/33  W=  203.0 p=0.0003853
+b_s0_drop_vis                vs b_s0                       SR_AUC diff=-0.0521  better/worse=15/35  W=  300.0 p=0.0008476
+b_s0_drop_vis                vs b_s0                       PR@20  diff=-0.0510  better/worse=12/33  W=  271.5 p=0.00549
+b_s0_drop_tir                vs b_s0                       SR_AUC diff=-0.3716  better/worse= 0/50  W=    0.0 p=1.776e-15
+b_s0_drop_tir                vs b_s0                       PR@20  diff=-0.4561  better/worse= 1/49  W=    6.0 p=2.487e-14
+b_s0_nogate_noise_vis_2.0    vs b_s0_nogate_drop_vis       SR_AUC diff=-0.0118  better/worse=20/30  W=  492.0 p=0.1629
+b_s0_nogate_noise_vis_2.0    vs b_s0_nogate_drop_vis       PR@20  diff=-0.0232  better/worse=18/24  W=  332.5 p=0.1368
+b_s0_nogate_noise_vis_2.0    vs b_s0_noise_vis_2.0         SR_AUC diff=-0.0808  better/worse=13/37  W=  263.0 p=0.0001859
+b_s0_nogate_noise_vis_2.0    vs b_s0_noise_vis_2.0         PR@20  diff=-0.1270  better/worse=15/31  W=  231.0 p=0.0007212
+b_s0_nogate_drop_vis         vs b_s0_drop_vis              SR_AUC diff=-0.0688  better/worse=16/34  W=  313.0 p=0.00138
+b_s0_nogate_drop_vis         vs b_s0_drop_vis              PR@20  diff=-0.1043  better/worse=15/30  W=  241.5 p=0.001837
+b_s0_nogate_noise_vis_2.0    vs ft_noise_vis_2.0           SR_AUC diff=-0.0212  better/worse=25/25  W=  571.0 p=0.5273
+b_s0_nogate_noise_vis_2.0    vs ft_noise_vis_2.0           PR@20  diff=-0.0402  better/worse=21/23  W=  436.0 p=0.4911
+b_s0_nogate_drop_vis         vs ft_drop_vis                SR_AUC diff=-0.0182  better/worse=22/28  W=  504.0 p=0.201
+b_s0_nogate_drop_vis         vs ft_drop_vis                PR@20  diff=-0.0282  better/worse=15/28  W=  386.0 p=0.2935
+b_s1_noise_vis_2.0           vs b_s1                       SR_AUC diff=-0.0528  better/worse=18/32  W=  356.0 p=0.005942
+b_s1_noise_vis_2.0           vs b_s1                       PR@20  diff=-0.0502  better/worse=16/26  W=  313.0 p=0.08332
+b_s2_noise_vis_2.0           vs b_s2                       SR_AUC diff=-0.0520  better/worse=12/38  W=  294.0 p=0.0006716
+b_s2_noise_vis_2.0           vs b_s2                       PR@20  diff=-0.0462  better/worse=12/29  W=  253.0 p=0.02144
+b_nonda_noise_vis_2.0        vs b_nonda                    SR_AUC diff=-0.0574  better/worse=13/37  W=  279.0 p=0.0003671
+b_nonda_noise_vis_2.0        vs b_nonda                    PR@20  diff=-0.0572  better/worse=14/31  W=  281.0 p=0.007596
+b_noaghm_noise_vis_2.0       vs b_noaghm                   SR_AUC diff=-0.0506  better/worse=18/32  W=  353.0 p=0.005406
+b_noaghm_noise_vis_2.0       vs b_noaghm                   PR@20  diff=-0.0503  better/worse=12/29  W=  266.0 p=0.03304
+b_pretest                    vs ft                         SR_AUC diff=+0.0035  better/worse=33/17  W=  535.5 p=0.3326
+b_pretest                    vs ft                         PR@20  diff=+0.0011  better/worse=22/18  W=  396.0 p=0.8507
+b_pretest                    vs b_s0                       SR_AUC diff=-0.0050  better/worse=29/21  W=  526.0 p=0.2866
+b_pretest                    vs b_s0                       PR@20  diff=-0.0084  better/worse=22/16  W=  338.0 p=0.6374
+b_s0_noise_vis_2.0           vs b_nonda_noise_vis_2.0      SR_AUC diff=+0.0142  better/worse=32/18  W=  398.0 p=0.02012
+b_s0_noise_vis_2.0           vs b_nonda_noise_vis_2.0      PR@20  diff=+0.0148  better/worse=23/16  W=  301.0 p=0.2142
+b_s0_noise_vis_2.0           vs b_noaghm_noise_vis_2.0     SR_AUC diff=+0.0068  better/worse=32/18  W=  418.0 p=0.03369
+b_s0_noise_vis_2.0           vs b_noaghm_noise_vis_2.0     PR@20  diff=+0.0074  better/worse=20/20  W=  383.0 p=0.7167
+b_nonda_noise_vis_2.0        vs ft_noise_vis_2.0           SR_AUC diff=+0.0454  better/worse=31/19  W=  434.0 p=0.04945
+b_nonda_noise_vis_2.0        vs ft_noise_vis_2.0           PR@20  diff=+0.0720  better/worse=28/19  W=  335.5 p=0.0156
+b_noaghm_noise_vis_2.0       vs ft_noise_vis_2.0           SR_AUC diff=+0.0528  better/worse=37/12  W=  245.0 p=0.0002566
+b_noaghm_noise_vis_2.0       vs ft_noise_vis_2.0           PR@20  diff=+0.0794  better/worse=31/13  W=  197.5 p=0.0005168
+b_s0_noise_vis_2.0           vs b_s1_noise_vis_2.0         SR_AUC diff=+0.0125  better/worse=31/19  W=  450.0 p=0.07083
+b_s0_noise_vis_2.0           vs b_s1_noise_vis_2.0         PR@20  diff=+0.0169  better/worse=23/17  W=  333.0 p=0.3007
+b_s1_noise_vis_2.0           vs b_s2_noise_vis_2.0         SR_AUC diff=-0.0079  better/worse=20/30  W=  480.0 p=0.1305
+b_s1_noise_vis_2.0           vs b_s2_noise_vis_2.0         PR@20  diff=-0.0126  better/worse=16/23  W=  353.5 p=0.6105
+b_s1_noise_vis_2.0           vs ft_noise_vis_2.0           SR_AUC diff=+0.0471  better/worse=38/12  W=  308.0 p=0.001147
+b_s1_noise_vis_2.0           vs ft_noise_vis_2.0           PR@20  diff=+0.0699  better/worse=31/13  W=  228.0 p=0.001834
+b_s2_noise_vis_2.0           vs ft_noise_vis_2.0           SR_AUC diff=+0.0549  better/worse=32/17  W=  277.0 p=0.0008459
+b_s2_noise_vis_2.0           vs ft_noise_vis_2.0           PR@20  diff=+0.0826  better/worse=28/16  W=  202.5 p=0.0006412
+b_s1_noise_vis_2.0           vs b_s1_drop_vis              SR_AUC diff=+0.0309  better/worse=27/23  W=  468.0 p=0.1032
+b_s1_noise_vis_2.0           vs b_s1_drop_vis              PR@20  diff=+0.0426  better/worse=25/17  W=  310.0 p=0.07685
+b_s1_drop_vis                vs ft_drop_vis                SR_AUC diff=+0.0074  better/worse=26/24  W=  565.0 p=0.4903
+b_s1_drop_vis                vs ft_drop_vis                PR@20  diff=+0.0162  better/worse=25/20  W=  433.5 p=0.343

@@ -1,0 +1,17 @@
+Frames sampled: 6257 (50 sequences, every 5th frame)
+
+mode             u_vis med [q25,q75]        u_vis<0.1  u_t med  u_snr med  u_exp med  sigma med    S med
+clean             0.864 [0.835,0.894]          0.0%    0.907      0.983      0.913     0.0207   0.6147
+noise_vis_1.0     0.060 [0.029,0.084]         83.3%    0.907      0.067      0.913     0.5778   0.6187
+noise_vis_2.0     0.016 [0.008,0.023]        100.0%    0.907      0.018      0.913     1.1539   0.6311
+gamma_vis_4.0     0.509 [0.414,0.580]          1.8%    0.907      0.994      0.520     0.0069   0.3879
+poisson_vis_8     0.124 [0.060,0.183]         38.7%    0.907      0.136      0.911     0.3817   0.5702
+lowlight_vis      0.349 [0.149,0.450]         19.1%    0.907      0.697      0.503     0.0512   0.3636
+
+Spearman correlation across 50 sequences: median clean u_vis vs SR_AUC loss when visible is removed (b_s0 clean - b_s0 drop_vis)
+  rho = +0.006  p = 0.967  (n=50)
+  (for reference) median clean u_vis vs clean SR_AUC: rho = +0.066 p = 0.65
+  median lowlight_vis u_vis vs visible-removal loss: rho = +0.033 p = 0.819
+
+Per-sequence median clean u_vis (sorted):
+  person3:0.313, lieongrass:0.606, bottle2:0.687, beer3:0.699, basketball2:0.750, behindtree:0.778, leaf2:0.779, sofaarea:0.783, courtyard2:0.790, adapter1:0.791, runner5:0.798, ebike1:0.838, cat5:0.840, corridor1:0.841, twoman1:0.843, car2:0.846, behindwindow:0.851, jump1:0.851, phone1:0.852, harddisk:0.854, runner1:0.855, person5:0.857, head2:0.858, person1:0.859, person2:0.859, cat1:0.860, cat4:0.861, undertree2:0.861, walkout:0.866, umbrella:0.866, manwithbag:0.870, lightup:0.875, car8:0.875, tabletennis:0.877, coke:0.882, car11:0.883, undershadow:0.887, crossroad:0.890, boxing:0.892, car5:0.895, truck1:0.896, bottle1:0.896, dog4:0.898, racket1:0.902, bike:0.914, threeriders:0.928, hand1:0.930, basketball4:0.930, toycar1:0.938, situp:0.942
